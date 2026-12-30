@@ -45,4 +45,61 @@ dict1={"name":"vedant","num1":12}
 print(dict1)
 type(dict1)
 
+# Indexing on Data Type:
+str1="Python"
+print(str1)
+print(str1[0])
+print(str1[1])
+print(str1[2])
+print(str1[3])
+print(str1[4])
+print(str1[5])
+
+l1=[10,20,30,40,50]
+print(l1[3])
+
+l2=["OM",True,17,[1,2,3],20]
+print(l2[3])
+print(l2[3][1])
+
+dict1={
+    "name":"OM",
+    "age":25,
+    "qualification":"BTech",
+    "Married":False,
+    "Fruits":["Mango","Apple"],
+    "Activities":{
+        "location":"panvel",
+        "hobbies":["Roming","scrolling","Talkative"]
+    }
+}
+print(dict1)
+
+print(dict1["qualification"])
+print(dict1["Fruits"])
+print(dict1["Fruits"][1])
+print(dict1["Activities"])
+print(dict1["Activities"]["location"])
+print(dict1["Activities"]["hobbies"])
+
+# Mutable and Immutable:
+str2="python"
+#print(str2)
+#str2[0]="w"
+str2="Java"
+print(str2)
+
+l1=[1,2,3]
+l2=l1
+#print(l1)
+#print(l2)
+l1="hello"
+print(l1)
+print(l2)
+
+l1=[1,2,3]
+l2=l1
+l1[0]=33
+print(l1)
+print(l2)
  
